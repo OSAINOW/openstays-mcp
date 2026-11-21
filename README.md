@@ -65,7 +65,7 @@ The data follows the open Passport schema at https://openstays.ai/passport-schem
 }
 ```
 
-**Claude.** Open Customize > Connectors, add a custom connector and enter `https://openstays.ai/api/mcp`.
+**Claude.** Open Plugins (in some accounts it is still called Customize > Connectors), select Add, then Add custom connector, and enter `https://openstays.ai/api/mcp`. In a chat, select + > Plugins and turn OpenStays on.
 
 **Any other MCP client.** Add `https://openstays.ai/api/mcp` as a remote server over Streamable HTTP.
 
