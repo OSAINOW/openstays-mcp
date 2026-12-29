@@ -39,7 +39,7 @@ It returns only the homes that match everything asked for, at most 10 at a time.
 
 Each result has the home's name, its place and size, photos where the owner has them, the owner's own website in `bookingUrl`, and a `passportId` that opens the full Passport.
 
-A search by dates returns only homes whose owner shares a calendar, and a search by budget returns only homes whose owner publishes a nightly price. A price is the owner's published rate and is not a live quote: the owner confirms the price and the booking.
+A search by dates leaves out homes known to be booked, and says which of the others are free and which to ask about. A search by budget returns only homes whose owner publishes a nightly price. A price is the owner's published rate and is not a live quote: the owner confirms the price and the booking.
 
 ### `get_property_passport`
 
