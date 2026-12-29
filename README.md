@@ -36,6 +36,7 @@ Searches public Property Passports. It searches the whole world or one country, 
 | A private group | `groupCode`, only if the person gave you one |
 | Dates | `checkIn` with `checkOut` |
 | Budget | `maxPricePerNight` with `currency` |
+| Special prices | `specialPricing`, for last minute, longer stay or set date deals |
 
 It returns only the homes that match everything asked for, at most 10 at a time. When there are more, `nextPage` gives the number of the next page.
 
