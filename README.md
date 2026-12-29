@@ -2,7 +2,7 @@
 
 OpenStays Property Passports is a hosted MCP server for short-term rentals that guests book directly with the owner.
 
-An AI assistant can use it to search houses, apartments, cabins and villas in more than 50 countries, and to read each home's Property Passport: the facts, photos and booking channels that its owner has approved. The guest then books with the owner, on the owner's own website.
+An AI assistant can use it to search houses, apartments, cabins and villas in over 60 countries, and to read each home's Property Passport: the facts, photos and booking channels that its owner has approved. The guest then books with the owner, on the owner's own website.
 
 The server is read-only and free to use. It needs no account, key or sign-in, and there is nothing to install.
 
@@ -26,12 +26,14 @@ Searches public Property Passports. It searches the whole world or one country, 
 |---|---|
 | A place | `country`, `destination` |
 | A property by its name | `name` |
-| Size | `bedrooms` (an exact number), `minBedrooms`, `minBathrooms`, `minBeds`, `minGuests` |
+| Size | `bedrooms` (an exact number), `minBedrooms`, `minBathrooms`, `minBeds`, `minDoubleBedrooms`, `minGuests` |
 | Type of home | `propertyType`, for example villa or cottage |
 | Amenities | `amenities`, for example `pool`, `sea_view`, `hot_tub`, `ev_charger` or `wheelchair_accessible` |
 | House rules | `pets`, `children`, `smoking`, `events`, `weddings` |
 | Who it suits | `families`, `businessTravel`, `longStays` |
-| Booking terms | `maxMinimumStayNights`, `bookingConfirmation`, `cancellationCategory` |
+| Booking terms | `maxMinimumStayNights`, `bookingConfirmation`, `cancellationCategory`, `paymentMethods` |
+| Distances | `near`, for example the beach within 1 km or a 15 minute walk, as the owner states it |
+| A private group | `groupCode`, only if the person gave you one |
 | Dates | `checkIn` with `checkOut` |
 | Budget | `maxPricePerNight` with `currency` |
 
